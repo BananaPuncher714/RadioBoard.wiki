@@ -1,5 +1,5 @@
 # How to get started with the RadioBoard API
-Javadocs can be found [here](## Tutorials: For more, check out the [Github wiki](https://github.com/BananaPuncher714/RadioBoard/wiki) and [repo](https://github.com/BananaPuncher714/RadioBoard)! You can find the javadocs [here](https://bananapuncher714.github.io/RadioBoard/))
+Javadocs can be found [here](https://bananapuncher714.github.io/RadioBoard/))
 ## Basics first
 Before you start adding in classes, don't forget to add `RadioBoard` as a dependency/soft-dependency to your `plugin.yml`!!!
 

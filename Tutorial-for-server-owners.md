@@ -10,8 +10,8 @@ Congratulations! You have now created your first fully functioning board and dis
 
 Remember that boards are the wall of maps that you built in game, and displays are what shows on the maps. You can use the command `/radioboard list boards` to view all boards and `/radioboard list displays` to view all displays. Now, lets say that you want to get rid of the board or the display. The command `/radioboard display remove example_display` will remove the display, and stop it from working. The command `/radioboard board remove example` will remove the board you just created.
 
-## Where do I go to make displays?
 So now you know how to make boards. It's as simple as using the `/radioboard board create <name> <map-id>` and the `/radioboards board remove <name>` commands. Note that when building a board, the wall on which you want the board to be should be the same material! Next, you'll learn how to make the actual stuff that gets shown, or the displays.
+## Where do I go to make displays?
 
 Inside the `/plugins/RadioBoard/` folder there should be 2 folders named `images/` and `providers/`. The `images/` folder is where RadioBoard checks when loading images. The `providers/` folder is where our display files are going to go. Currently there should be a file called `example-canvas.yml` inside. It should look like this:
 ```YAML

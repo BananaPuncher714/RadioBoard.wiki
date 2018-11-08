@@ -2,7 +2,7 @@
 In the [previous section](https://github.com/BananaPuncher714/RadioBoard/wiki/Tutorial-for-server-owners), we covered how to make basic displays and boards. Here, you'll learn how to make custom displays to display whatever stuff you want. RadioBoard supports gifs, images, buttons, switches, and a cloud effect by default.
 
 ## A basic display file
-A basic display file looks like this:
+A basic display file is located under `/plugins/RadioBoard/providers/` and looks like this:
 ```YAML
 width: 768
 height: 768
@@ -82,4 +82,4 @@ The `CLOUD` type is slightly different. Rather than being a main image, it acts 
 ```
 ![shinoa cloudy](https://i.imgur.com/oxy8i6w.png)
 ## How to load and test your display
-To test, first make sure you have a board constructed in-game. Run the command `/radioboard display create <name> <map-id> <display-file> <width> <height>`, where the `name` of your display can be anything you want. The `map-id`, `width` and `height` should be the same as your board. The `display-file` should be the name of the display file you saved under `/plugins/RadioBoard/providers/`. You can use the same `name` if you already made one before since it will overwrite the old one.
+To test, first make sure you have a board constructed in-game and a provider file saved in `/plugins/RadioBoard/providers/`. Run the command `/radioboard display create <name> <map-id> <display-file> <width> <height>`, where the `name` of your display can be anything you want. The `map-id`, `width` and `height` should be the same as your board. The `display-file` should be the name of the display file you saved under `/plugins/RadioBoard/providers/`. You can use the same `name` if you already made one before since it will overwrite the old one.

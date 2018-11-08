@@ -2,7 +2,8 @@
 ![kurisu gif](https://i.imgur.com/sDYRBcj.gif)
 
 Here you can find all sorts of useful information on how to configure and set up RadioBoard from scratch! There will also be a tutorial on how to use the API, for developers.
-
+## Download:
+Get it [here](https://www.spigotmc.org/resources/radioboard.62210/)
 ## Links for server owners:
 - [Tutorial start](https://github.com/BananaPuncher714/RadioBoard/wiki/Tutorial-for-server-owners)
 ## Links for developers:

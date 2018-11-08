@@ -1,4 +1,5 @@
 # MapDisplayProviders
+![demo](https://i.imgur.com/RvvgeOW.png)
 [MapDisplayProviders](https://bananapuncher714.github.io/RadioBoard/io/github/bananapuncher714/radioboard/api/MapDisplayProvider.html) are given a [MapDisplay](https://github.com/BananaPuncher714/RadioBoard/blob/master/io/github/bananapuncher714/radioboard/api/MapDisplay.java) and are responsible for providing [Frames](https://bananapuncher714.github.io/RadioBoard/io/github/bananapuncher714/radioboard/api/Frame.html) which detail where a Minecraft colored image should go. First we'll create a class that implements it. We will save the `MapDisplay` when the `provideFor()` method is called so we can use it in the future if we need. We'll also remove it when the `stopProviding()` method is called.
 ```Java
 public class ExampleMapDisplayProvider implements MapDisplayProvider {

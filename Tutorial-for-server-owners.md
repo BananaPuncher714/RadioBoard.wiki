@@ -4,7 +4,7 @@ The first thing you'll want to do is create a 6x6 wall, all out of the same mate
 ![wall](https://i.imgur.com/QFSwUTQ.png)
 Then, place an item frame on the top left corner of the wall.
 ![frame](https://i.imgur.com/FdI8nKG.png)
-Afterwards, while looking at the map, run the command `/radioboard board create example 0`. This will create a BoardFrame, and should display a welcome screen that looks somewhat like this:
+Afterwards, while looking at the item frame, run the command `/radioboard board create example 0`. This will create a BoardFrame, and should display a welcome screen that looks somewhat like this:
 ![welcome](https://i.imgur.com/e1s4W9f.png)
 Congratulations! You have now created your first fully functioning board and display! Now, if you click on the words at the top, it will tell you messages, and the button at the bottom should give you sticks. This is just one example of how you can use these boards.
 

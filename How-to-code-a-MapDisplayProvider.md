@@ -77,6 +77,7 @@ We call the `MapDisplay#update()` method, which calls our `getSource()` method, 
 
 We are going to make a new [`RBoard`](https://github.com/BananaPuncher714/RadioBoard/blob/master/io/github/bananapuncher714/radioboard/RBoard.java), which is the implementation for a MapDisplay. We can put this in our `onEnable` to create and display the board for all online players:
 ```Java
+public class RadioBoardExample extends JavaPlugin {
 	@Override
 	public void onEnable() {
 		MapDisplay display = new RBoard( "color_example", 0, 6, 6 );
@@ -86,8 +87,9 @@ We are going to make a new [`RBoard`](https://github.com/BananaPuncher714/RadioB
 			display.addObserver( new RadioObserver( player.getUniqueId() ) );
 		}
 		
-		display.setSource( new ExampleMapDisplayProvider( Color.BLACK, Color.DARK_GRAY, Color.LIGHT_GRAY, Color.WHITE ) );
+		display.setSource( new ExampleMapDisplayProvider( Color.RED, Color.ORANGE, Color.YELLOW, Color.GREEN, Color.CYAN, Color.BLUE, Color.MAGENTA, Color.BLACK, Color.WHITE ) );
 	}
+}
 ```
 If we want to add more people, calling the `MapDisplay#update( RadioObserver... )` is required to update the map for them. On server restart, all displays are removed, so there is no need to explicitly terminate the provider or display.
 

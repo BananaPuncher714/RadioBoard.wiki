@@ -90,3 +90,7 @@ We are going to make a new [`RBoard`](https://github.com/BananaPuncher714/RadioB
 	}
 ```
 If we want to add more people, calling the `MapDisplay#update( RadioObserver... )` is required to update the map for them. On server restart, all displays are removed, so there is no need to explicitly terminate the provider or display.
+
+Once you set up a board and start your server, you should get a result that looks like this:
+![image](https://i.imgur.com/UWcOI0Y.png)
+Left clicking it should cause it to cycle its various colors.

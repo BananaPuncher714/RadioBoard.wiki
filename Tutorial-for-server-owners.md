@@ -8,7 +8,7 @@ Afterwards, while looking at the item frame, run the command `/radioboard board 
 ![welcome](https://i.imgur.com/e1s4W9f.png)
 Congratulations! You have now created your first fully functioning board and display! Now, if you click on the words at the top, it will tell you messages, and the button at the bottom should give you sticks. This is just one example of how you can use these boards.
 
-Now, lets say that you want to get rid of the board or the display. Remember that boards are the wall of maps that you built in game, and displays are what shows on the maps. You can use the command `/radioboard list boards` to view all boards and `/radioboard list displays` to view all displays. The command `/radioboard display remove example_display` will remove the display, and stop it from working. The command `/radioboard board remove example` will remove the board you just created.
+Remember that boards are the wall of maps that you built in game, and displays are what shows on the maps. You can use the command `/radioboard list boards` to view all boards and `/radioboard list displays` to view all displays. Now, lets say that you want to get rid of the board or the display. The command `/radioboard display remove example_display` will remove the display, and stop it from working. The command `/radioboard board remove example` will remove the board you just created.
 
 ## Where do I go to make displays?
 So now you know how to make boards. It's as simple as using the `/radioboard boards create <name> <map-id>` and the `/radioboards boards remove <name>` commands. Note that when building a board, the wall on which you want the board to be should be the same material! Next, you'll learn how to make the actual stuff that gets shown, or the displays.

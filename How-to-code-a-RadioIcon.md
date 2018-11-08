@@ -115,4 +115,5 @@ If we want to add more people, calling the MapDisplay#update( RadioObserver... )
 
 Once you set up a board and load it onto the server, it should look like this:
 ![multiple images](https://i.imgur.com/eZjYH2Q.gif)
+
 Note that another feature of the RadioCanvas is the ability to combine semi-transparent RadioIcons on top of one another, so there is no need to worry about improper overlapping or anything like that.

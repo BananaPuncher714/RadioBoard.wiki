@@ -57,8 +57,8 @@ public class ExampleMapDisplayProvider implements MapDisplayProvider {
 	public void interactAt( Entity entity, DisplayInteract action, int x, int y ) {
 		if ( action == DisplayInteract.LEFT_CLICK ) {
 			colorIndex = ( colorIndex + 1 ) % colors.length;
+                        display.update();
 		}
-		display.update();
 	}
 
 	@Override

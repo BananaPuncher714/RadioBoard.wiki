@@ -12,7 +12,6 @@ Remember that boards are the wall of maps that you built in game, and displays a
 
 So now you know how to make boards. It's as simple as using the `/radioboard board create <name> <map-id>` and the `/radioboards board remove <name>` commands. Note that when building a board, the wall on which you want the board to be should be the same material! Next, you'll learn how to make the actual stuff that gets shown, or the displays.
 ## Where do I go to make displays?
-
 Inside the `/plugins/RadioBoard/` folder there should be 2 folders named `images/` and `providers/`. The `images/` folder is where RadioBoard checks when loading images. The `providers/` folder is where our display files are going to go. Currently there should be a file called `example-canvas.yml` inside. It should look like this:
 ```YAML
 width: 768

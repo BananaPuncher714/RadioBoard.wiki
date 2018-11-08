@@ -34,7 +34,7 @@ public class ExampleMapDisplayProvider implements MapDisplayProvider {
 	
 	public ExampleMapDisplayProvider( Color... colors ) {
 		Validate.isTrue( colors.length > 0, "At least 1 color must be provided!" );
-		this.colors = Arrays.copyOf( colors, colors.length );
+		this.colors = colors.clone();
 	}
 	
 	@Override

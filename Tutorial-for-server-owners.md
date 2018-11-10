@@ -25,9 +25,11 @@ elements:
     height: 100
     data:
       on-image: "example/logo.png"
-      on-command: "/tellraw %player_name% [\"\",{\"text\":\"Thanks for using \",\"color\":\"gold\"},{\"text\":\"RadioBoard\",\"color\":\"light_purple\"},{\"text\":\"!\",\"color\":\"gold\"}]"
+      on-command:
+      - "/tellraw %player_name% [\"\",{\"text\":\"Thanks for using \",\"color\":\"gold\"},{\"text\":\"RadioBoard\",\"color\":\"light_purple\"},{\"text\":\"!\",\"color\":\"gold\"}]"
       off-image: "example/logo.png"
-      off-command: "/tellraw %player_name% {\"text\":\"Be sure to check out the documentation!\",\"color\":\"gold\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/BananaPuncher714/RadioBoard/wiki\"}}"
+      off-command:
+      - "/tellraw %player_name% {\"text\":\"Be sure to check out the documentation!\",\"color\":\"gold\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/BananaPuncher714/RadioBoard/wiki\"}}"
   - type: "GIF"
     x: 480
     y: 80
@@ -50,7 +52,8 @@ elements:
     data:
       clicked-image: "example/on-switch.png"
       unclicked-image: "example/off-switch.png"
-      command: "give %player_name% stick"
+      command:
+      - "give %player_name% stick"
       button-delay: 500
 ```
 The first 2 things you'll see are the `width` and `height`. The width and the height should be in pixels, and be the same size as how large you want your board to be. For example, if your board is 6 by 6, and each map is 128 pixels wide and high, the width and height should be 6*128, or 768. The next is the `background-image`. This is optional, but will allow you to set an image for the back if you want. It will be auto resized to fit the board completely. The image should exist in the `/plugins/RadioBoard/images/` folder.

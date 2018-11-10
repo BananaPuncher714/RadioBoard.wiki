@@ -56,7 +56,7 @@ The gif must be located relative to `/plugins/RadioBoard/images/`
       gif: "<gif file>"
 ```
 ### BUTTON
-The button requires more than image files. It needs a `clicked-image` and an `unclicked-image` file which are shown whenever a button is pressed/unpressed. The `command` is what gets ran by either the player or the server whenever the button is pressed. When ran, if the command starts with a `/`, then it will be run by the player. It also automatically translates `%player_name%` to the name of the player when ran. The `button-delay` is how long the button will stay pressed. When pressed, players cannot press the button until it un-presses.
+The button requires more than image files. It needs a `clicked-image` and an `unclicked-image` file which are shown whenever a button is pressed/unpressed. The `command` is what gets ran by either the player or the server whenever the button is pressed. It must be a list of commands. When ran, if the command starts with a `/`, then it will be run by the player. It also automatically translates `%player_name%` to the name of the player when ran. The `button-delay` is how long the button will stay pressed. When pressed, players cannot press the button until it un-presses.
 ```YAML
     data:
       clicked-image: "<image file>"

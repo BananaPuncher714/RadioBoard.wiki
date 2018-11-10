@@ -61,7 +61,9 @@ The button requires more than image files. It needs a `clicked-image` and an `un
     data:
       clicked-image: "<image file>"
       unclicked-image: "<image file>"
-      command: "<command>"
+      command:
+      - "<command>"
+      - "<command>"
       button-delay: <delay in milliseconds>
 ```
 ### SWITCH
@@ -69,9 +71,12 @@ This is straightforward and similar to the button. Switches have 2 states, and r
 ```YAML
     data:
       on-image: "<image file>"
-      on-command: "<command>"
+      on-command:
+      - "<command>"
+      - "<command>"
       off-image: "<image file>"
-      off-command: "<command>"
+      off-command:
+      - "<command>"
 ```
 ### CLOUD
 The `CLOUD` type is slightly different. Rather than being a main image, it acts as an overlay, so it can give a rectangular region a *cloudy* effect. The `transparency` is how transparent the cloud will be. A value of `0` means it is fully transparent, and a value of `255` means its fully opaque. The `delay` is how often the cloud updates in milliseconds. Do not set this too low, particularly if the cloud covers a large area, like 9 item frames, or else it may cause the client issues.
